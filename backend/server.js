@@ -12,9 +12,13 @@ const PORT = process.env.PORT || 5000;
 
 connectDB();
 
+const allowedOrigin = process.env.CLIENT_URL
+  ? process.env.CLIENT_URL.replace(/\/$/, '')
+  : '*';
+
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || '*',
+    origin: allowedOrigin,
   })
 );
 app.use(express.json());
