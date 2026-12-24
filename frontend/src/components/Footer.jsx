@@ -4,7 +4,7 @@ function Footer() {
       <div className="footer-inner">
         <span>Campus Facility Complaint Management System</span>
         <span className="footer-student">
-          Anchal Kushwaha | Roll No: YOUR_ROLL_NUMBER
+          Name: Anchal Kushwaha | Roll No: 2500320100191
         </span>
       </div>
     </footer>
