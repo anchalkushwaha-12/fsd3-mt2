@@ -2,6 +2,12 @@
 
 A full-stack web application built with **React.js (Vite)**, **Node.js**, **Express.js**, **MongoDB**, and **Mongoose** for submitting, tracking, filtering, and managing campus facility complaints.
 
+## Links & Student Details
+
+- **Live Frontend (Render):** https://fsd3-mt2-frontend-9w6m.onrender.com/
+- **GitHub Repository:** https://github.com/anchalkushwaha-12/fsd3-mt2
+- **Student:** Anchal Kushwaha (`2500320100191`)
+
 ## Project Structure
 
 ```text
