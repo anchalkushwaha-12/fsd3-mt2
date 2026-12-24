@@ -76,7 +76,7 @@ function ComplaintForm({ onSubmit, isSubmitting }) {
           autoCorrect="off"
           autoCapitalize="none"
           spellCheck={false}
-          placeholder="e.g., 23BCS1042"
+          placeholder="e.g., 2500320100191"
         />
         <div className="error-msg">
           <span role="img" aria-label="Error">❌</span> Please enter your roll number.
